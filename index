@@ -1,0 +1,6 @@
+<?php
+echo "<h1>PHP Session Demo</h1>";
+echo "<a href='cart.php'>Shopping Cart Example</a><br>";
+echo "<a href='coupon.php'>Coupon Generator Example</a><br>";
+echo "<a href='visits.php'>Visit Counter Example</a><br>";
+?>
